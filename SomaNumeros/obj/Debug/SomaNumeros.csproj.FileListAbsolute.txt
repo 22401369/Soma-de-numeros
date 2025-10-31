@@ -1,0 +1,10 @@
+H:\LogP\SomaNumeros\SomaNumeros\bin\Debug\SomaNumeros.exe.config
+H:\LogP\SomaNumeros\SomaNumeros\bin\Debug\SomaNumeros.exe
+H:\LogP\SomaNumeros\SomaNumeros\bin\Debug\SomaNumeros.pdb
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.csproj.AssemblyReference.cache
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.Properties.Resources.resources
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.csproj.GenerateResource.cache
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.csproj.CoreCompileInputs.cache
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.exe
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.pdb
+H:\LogP\SomaNumeros\SomaNumeros\obj\Debug\SomaNumeros.Soma.resources
